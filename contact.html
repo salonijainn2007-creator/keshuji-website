@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Keshuji Sweets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="brand"><img src="images/logo.jpeg" alt="Keshuji Sweets logo" width="70" height="70"></a>
+        <button type="button" id="menu-toggle">Menu</button>
+        <nav id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="container">
+            <h1>Contact Us</h1>
+            <p>Planning a wedding or festival order? Send us a message or call.</p>
+            <div class="grid">
+                <article class="card">
+                    <h2>Shop details</h2>
+                    <p>Opp. 1st Petrol Pump &amp; Near New Post Office, Kuchaman City, Rajasthan 341508</p>
+                    <p>Open 7:00 AM to 10:30 PM</p>
+                    <p><a href="tel:9829409477">9829409477</a> or <a href="tel:9667966650">9667966650</a></p>
+                    <p><a href="https://wa.me/919829409477">Order on WhatsApp</a></p>
+                    <p><a href="https://maps.app.goo.gl/VP5rAvRJtwJKPmoBA?g_st=aw">Open in Google Maps</a></p>
+                </article>
+                <article class="card">
+                    <h2>Send an inquiry</h2>
+                    <form action="mailto:keshujisweets1965@gmail.com" id="contact-form">
+                        <p><label for="name">Your name</label><br><input type="text" id="name" name="name" required minlength="2"></p>
+                        <p><label for="phone">Phone number</label><br><input type="number" id="phone" name="phone" required></p>
+                        <p><label for="email">Email</label><br><input type="email" id="email" name="email"></p>
+                        <p><label for="message">Your order or question</label><br><input type="text" id="message" name="message" required maxlength="200"></p>
+                        <button type="submit" class="button">Send Inquiry</button>
+                    </form>
+                    <p id="form-note"></p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Keshuji Sweets, Opp. 1st Petrol Pump &amp; Near New Post Office, Kuchaman City, Rajasthan 341508</p>
+        <p>Open 7:00 AM to 10:30 PM | <a href="tel:9829409477">9829409477</a> | <a href="tel:9667966650">9667966650</a> | <a href="mailto:keshujisweets1965@gmail.com">Email us</a></p>
+        <p>Instagram: [TO REPLACE] | Facebook: [TO REPLACE]</p>
+        <p>&copy; Keshuji Sweets, since 1965. Website by Saloni Jain.</p>
+    </footer>
+    <a href="tel:9829409477" class="sticky-cta">Call Us</a>
+    <script src="script.js"></script>
+</body>
+</html>
